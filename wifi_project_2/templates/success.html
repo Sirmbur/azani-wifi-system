@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Payment Successful</title>
+    <style>
+        body { font-family: sans-serif; display: flex; justify-content: center; padding-top: 50px; background: #e8f5e9; }
+        .card { background: white; padding: 2rem; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); text-align: center; }
+        h1 { color: #2e7d32; }
+        .details { margin: 20px 0; padding: 10px; border-top: 1px solid #eee; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>Payment Received! ✅</h1>
+        <p>Your Wi-Fi access is now active.</p>
+        
+        <div class="details">
+            <p><strong>Phone:</strong> {{ phone }}</p>
+            <p><strong>Expires at:</strong> {{ expiry }}</p>
+            <p><strong>Total Paid:</strong> {{ cost }} bob</p>
+        </div>
+        
+        <p>You can now browse the internet.</p>
+    </div>
+</body>
+</html>

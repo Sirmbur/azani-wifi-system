@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Azani ISP - Home</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f4f7f6; margin: 0; display: flex; justify-content: center; align-items: center; height: 100vh; }
+        .container { background: white; padding: 30px; border-radius: 15px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); width: 100%; max-width: 400px; text-align: center; }
+        h1 { color: #007bff; margin-bottom: 5px; font-size: 28px; }
+        p.subtitle { color: #666; margin-bottom: 25px; font-size: 14px; }
+        .price-tag { background: #e7f3ff; color: #007bff; padding: 10px; border-radius: 8px; font-weight: bold; margin-bottom: 20px; display: inline-block; }
+        input { width: 100%; padding: 12px; margin: 10px 0; border: 1px solid #ddd; border-radius: 8px; box-sizing: border-box; font-size: 16px; }
+        button { width: 100%; padding: 15px; background-color: #28a745; color: white; border: none; border-radius: 8px; font-size: 18px; font-weight: bold; cursor: pointer; transition: 0.3s; }
+        button:hover { background-color: #218838; }
+        .footer { margin-top: 20px; font-size: 12px; color: #aaa; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Azani ISP</h1>
+        <p class="subtitle">Fast & Reliable Internet Connection</p>
+        
+        <div class="price-tag">Price: 9.80 bob per hour</div>
+
+        <form action="/purchase" method="POST">
+            <input type="number" name="phone" placeholder="Enter M-Pesa Number (e.g. 2547...)" required>
+            <input type="number" name="hours" placeholder="How many hours?" min="1" required>
+            <button type="submit">Pay & Connect Now</button>
+        </form>
+
+        <div class="footer">
+            &copy; 2026 Azani Internet Service Provider
+        </div>
+    </div>
+</body>
+</html>
